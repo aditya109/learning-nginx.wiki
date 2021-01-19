@@ -4,3 +4,5 @@ Implementing `NginX` as a web-server and load-balancer
 
 ### Concepts Covered Here:
 
+- [ ] [Nginx-In-Detailed](https://github.com/aditya109/learning-nginx/wiki/Nginx-In-Detailed)
+
